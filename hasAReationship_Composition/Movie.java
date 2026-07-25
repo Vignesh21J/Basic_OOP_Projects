@@ -4,7 +4,7 @@ public class Movie {
 	private String title;
 	private int ticketPrice;
 	
-	Actor actor;  // Movie Has-A Actor, so Actor reference
+	private Actor actor;  // Movie Has-A Actor, so Actor reference
 
 	Movie() {
 
