@@ -5,6 +5,10 @@ public class Movie {
 	private int ticketPrice;
 	
 	Actor actor;  // Movie Has-A Actor, so Actor reference
+
+	Movie() {
+
+	}
 	
 	Movie(String title) {
 		this.title = title;
