@@ -4,7 +4,7 @@ public class Theatre {
 	private String theatreName;
 	private String theatreAddr;
 	
-	Movie movie;  // Theatre Has-A Movie
+	private Movie movie;  // Theatre Has-A Movie
 
 	Theatre() {
 
