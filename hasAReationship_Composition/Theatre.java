@@ -5,6 +5,10 @@ public class Theatre {
 	private String theatreAddr;
 	
 	Movie movie;  // Theatre Has-A Movie
+
+	Theatre() {
+
+	}
 	
 	Theatre(String theatreName) {
 		this.theatreName = theatreName;
