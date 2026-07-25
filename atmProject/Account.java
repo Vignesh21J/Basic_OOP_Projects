@@ -5,6 +5,10 @@ public class Account {
 	private int password;    // r, m
 	private long accNumber;    // r
 	private double balance;    // r, m
+
+	Account() {
+		
+	}
 	
 	Account(String accHolderName, int password, long accNumber, double balance) {
 		this.accHolderName = accHolderName;
