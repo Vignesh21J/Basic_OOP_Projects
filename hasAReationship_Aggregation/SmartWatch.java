@@ -4,6 +4,10 @@ public class SmartWatch {
 	String brand;
 	String color;
 	double price;
+
+	SmartWatch() {
+		
+	}
 	
 	SmartWatch(String brand) {
 		this.brand = brand;
