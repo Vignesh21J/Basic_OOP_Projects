@@ -4,7 +4,7 @@ public class Mobile {
 	int ram;
 	int rom;
 	
-	SmartWatch watch;
+	private SmartWatch watch;
 
 	Mobile() {
 		
