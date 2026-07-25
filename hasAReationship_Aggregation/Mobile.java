@@ -5,6 +5,10 @@ public class Mobile {
 	int rom;
 	
 	SmartWatch watch;
+
+	Mobile() {
+		
+	}
 	
 	Mobile(int ram, int rom) {
 		this.ram = ram;
