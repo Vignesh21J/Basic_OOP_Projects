@@ -7,7 +7,7 @@ public class TheatreDetails {
 		
 		// t1.theatreDetails();
 		
-		t1.movie.movieDetails();
+		// t1.movie.movieDetails();
 		
 		// t1.movie.actor.actorDetails();
 		
